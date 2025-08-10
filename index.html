@@ -1,0 +1,883 @@
+<!doctype html>
+
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1.0, user-scalable=yes">
+  <meta name="theme-color" content="#4F7DC9">
+  <meta charset="UTF-8">
+  <title>Dart Operators: A Comprehensive Guide</title>
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Source+Code+Pro:400|Roboto:400,300,400italic,500,700|Roboto+Mono">
+  <link rel="stylesheet" href="//fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="https://storage.googleapis.com/claat-public/codelab-elements.css">
+  <style>
+    .success {
+      color: #1e8e3e;
+    }
+    .error {
+      color: red;
+    }
+     #done, #arrow-back {
+        display: none !important;
+      }
+  </style>
+</head>
+<body>
+  <google-codelab-analytics gaid="UA-49880327-14" ga4id=""></google-codelab-analytics>
+  <google-codelab codelab-gaid=""
+                  codelab-ga4id=""
+                  id="dart-operators-codelabs"
+                  title="Dart Operators: A Comprehensive Guide"
+                  environment="web"
+                  feedback-link="https://github.com/your-repo">
+    
+      <google-codelab-step label="Overview" duration="2">
+        <p>Welcome to the comprehensive guide on Dart Operators! This codelab will teach you everything you need to know about operators in the Dart programming language.</p>
+<p>Operators are essential building blocks in any programming language. They allow you to perform mathematical calculations, make comparisons, combine conditions, and manipulate data effectively.</p>
+<p><strong>What you'll learn:</strong></p>
+<ul>
+<li>Arithmetic operators for mathematical operations</li>
+<li>Increment and decrement operators</li>
+<li>Assignment operators for variable manipulation</li>
+<li>Relational operators for comparisons</li>
+<li>Logical operators for boolean logic</li>
+<li>Type test operators for runtime type checking</li>
+<li>Practical examples and exercises</li>
+</ul>
+<p><strong>Prerequisites:</strong></p>
+<ul>
+<li>Basic understanding of Dart syntax</li>
+<li>Knowledge of variables and data types</li>
+<li>A Dart development environment (DartPad recommended)</li>
+</ul>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Understanding Operators" duration="5">
+        <p>Before diving into specific operators, let's understand what operators are and how they work in Dart.</p>
+<h2 is-upgraded>What are Operators?</h2>
+<p>Operators are symbols that perform operations on operands (variables, values, or expressions). In Dart, operators are used to:</p>
+<ul>
+<li>Perform mathematical calculations</li>
+<li>Compare values</li>
+<li>Combine conditions</li>
+<li>Assign values to variables</li>
+<li>Check types at runtime</li>
+</ul>
+<h2 is-upgraded>Operator Categories</h2>
+<p>Dart operators can be categorized into several types:</p>
+<ol type="1">
+<li><strong>Arithmetic Operators</strong> - For mathematical operations</li>
+<li><strong>Increment/Decrement Operators</strong> - For increasing/decreasing values</li>
+<li><strong>Assignment Operators</strong> - For assigning values</li>
+<li><strong>Relational Operators</strong> - For comparisons</li>
+<li><strong>Logical Operators</strong> - For boolean logic</li>
+<li><strong>Type Test Operators</strong> - For type checking</li>
+</ol>
+<h2 is-upgraded>Basic Example</h2>
+<p>Here's a simple example showing different operators:</p>
+<pre><code language="language-dart" class="language-dart">void main() {
+  int a = 10;
+  int b = 3;
+  
+  // Arithmetic operators
+  int sum = a + b;        // 13
+  int difference = a - b;  // 7
+  int product = a * b;     // 30
+  double quotient = a / b; // 3.333...
+  
+  // Relational operators
+  bool isGreater = a > b;  // true
+  bool isEqual = a == b;   // false
+  
+  // Logical operators
+  bool bothPositive = (a > 0) && (b > 0); // true
+  
+  print('Sum: $sum');
+  print('Is greater: $isGreater');
+  print('Both positive: $bothPositive');
+}
+</code></pre>
+<p>Positive : Understanding operators is fundamental to writing effective Dart code!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Arithmetic Operators" duration="8">
+        <p>Arithmetic operators are the most commonly used operators in programming. They perform basic mathematical operations.</p>
+<h2 is-upgraded>Basic Arithmetic Operators</h2>
+<table>
+<tr><td colspan="1" rowspan="1"><p><strong>Operator</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Name</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Description</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Example</strong></p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>+</p>
+</td><td colspan="1" rowspan="1"><p>Addition</p>
+</td><td colspan="1" rowspan="1"><p>Adds two operands</p>
+</td><td colspan="1" rowspan="1"><p>5 + 3 = 8</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>-</p>
+</td><td colspan="1" rowspan="1"><p>Subtraction</p>
+</td><td colspan="1" rowspan="1"><p>Subtracts second operand from first</p>
+</td><td colspan="1" rowspan="1"><p>10 - 4 = 6</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>*</p>
+</td><td colspan="1" rowspan="1"><p>Multiplication</p>
+</td><td colspan="1" rowspan="1"><p>Multiplies two operands</p>
+</td><td colspan="1" rowspan="1"><p>6 * 7 = 42</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>/</p>
+</td><td colspan="1" rowspan="1"><p>Division</p>
+</td><td colspan="1" rowspan="1"><p>Divides first operand by second (returns double)</p>
+</td><td colspan="1" rowspan="1"><p>15 / 3 = 5.0</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>~/</p>
+</td><td colspan="1" rowspan="1"><p>Integer Division</p>
+</td><td colspan="1" rowspan="1"><p>Divides and returns integer result</p>
+</td><td colspan="1" rowspan="1"><p>15 ~/ 4 = 3</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>%</p>
+</td><td colspan="1" rowspan="1"><p>Modulus</p>
+</td><td colspan="1" rowspan="1"><p>Returns remainder after division</p>
+</td><td colspan="1" rowspan="1"><p>17 % 5 = 2</p>
+</td></tr>
+</table>
+<h2 is-upgraded>Practical Example</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  int num1 = 20;
+  int num2 = 6;
+  
+  print('=== Arithmetic Operations ===');
+  print('Addition: ${num1 + num2}');           // 26
+  print('Subtraction: ${num1 - num2}');        // 14
+  print('Multiplication: ${num1 * num2}');     // 120
+  print('Division: ${num1 / num2}');           // 3.333...
+  print('Integer Division: ${num1 ~/ num2}');  // 3
+  print('Modulus: ${num1 % num2}');           // 2
+  
+  // Working with doubles
+  double price = 19.99;
+  int quantity = 3;
+  double total = price * quantity;
+  print('Total cost: \$${total.toStringAsFixed(2)}');
+}
+</code></pre>
+<h2 is-upgraded>Try It Yourself</h2>
+<p>Open DartPad and try these calculations:</p>
+<pre><code language="language-dart" class="language-dart">void main() {
+  // Your turn! Calculate these:
+  int a = 25;
+  int b = 4;
+  
+  // Calculate: a + b, a - b, a * b, a / b, a ~/ b, a % b
+  // Print each result
+  
+}
+</code></pre>
+<p>Negative : Remember that division (/) always returns a double, while integer division (~/) returns an int!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Increment and Decrement Operators" duration="6">
+        <p>Increment and decrement operators are used to increase or decrease the value of a variable by 1. These are very common in loops and counters.</p>
+<h2 is-upgraded>Types of Increment/Decrement</h2>
+<table>
+<tr><td colspan="1" rowspan="1"><p><strong>Operator</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Name</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Description</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Example</strong></p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>++var</p>
+</td><td colspan="1" rowspan="1"><p>Pre-increment</p>
+</td><td colspan="1" rowspan="1"><p>Increases value by 1, then returns new value</p>
+</td><td colspan="1" rowspan="1"><p>int x = 5; int y = ++x; // x=6, y=6</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>var++</p>
+</td><td colspan="1" rowspan="1"><p>Post-increment</p>
+</td><td colspan="1" rowspan="1"><p>Returns current value, then increases by 1</p>
+</td><td colspan="1" rowspan="1"><p>int x = 5; int y = x++; // x=6, y=5</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>--var</p>
+</td><td colspan="1" rowspan="1"><p>Pre-decrement</p>
+</td><td colspan="1" rowspan="1"><p>Decreases value by 1, then returns new value</p>
+</td><td colspan="1" rowspan="1"><p>int x = 5; int y = --x; // x=4, y=4</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>var--</p>
+</td><td colspan="1" rowspan="1"><p>Post-decrement</p>
+</td><td colspan="1" rowspan="1"><p>Returns current value, then decreases by 1</p>
+</td><td colspan="1" rowspan="1"><p>int x = 5; int y = x--; // x=4, y=5</p>
+</td></tr>
+</table>
+<h2 is-upgraded>Understanding the Difference</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  int counter = 0;
+  
+  print('=== Pre vs Post Increment ===');
+  
+  // Pre-increment example
+  int preResult = ++counter;
+  print('Pre-increment: counter = $counter, result = $preResult'); // 1, 1
+  
+  counter = 0; // Reset
+  
+  // Post-increment example
+  int postResult = counter++;
+  print('Post-increment: counter = $counter, result = $postResult'); // 1, 0
+  
+  // Common usage in loops
+  print('\n=== Loop Example ===');
+  for (int i = 0; i < 3; i++) {
+    print('Iteration $i');
+  }
+}
+</code></pre>
+<h2 is-upgraded>Practical Applications</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  // Counter example
+  int visitors = 0;
+  
+  // Simulate visitors entering
+  print('=== Visitor Counter ===');
+  print('Initial visitors: $visitors');
+  
+  visitors++; // First visitor
+  print('After first visitor: $visitors');
+  
+  ++visitors; // Second visitor
+  print('After second visitor: $visitors');
+  
+  visitors--; // One visitor leaves
+  print('After one leaves: $visitors');
+  
+  // Array indexing
+  List<String> fruits = ['apple', 'banana', 'orange'];
+  int index = 0;
+  
+  print('\n=== Array Access ===');
+  print('First fruit: ${fruits[index++]}'); // apple, index becomes 1
+  print('Second fruit: ${fruits[index]}');  // banana
+}
+</code></pre>
+<p>Positive : Pre-increment/decrement is generally more efficient as it doesn't require a temporary variable!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Assignment Operators" duration="5">
+        <p>Assignment operators are used to assign values to variables. Dart provides both simple assignment and compound assignment operators.</p>
+<h2 is-upgraded>Simple Assignment</h2>
+<p>The basic assignment operator (=) assigns a value to a variable:</p>
+<pre><code language="language-dart" class="language-dart">void main() {
+  int age = 25;
+  String name = "John";
+  bool isStudent = true;
+  
+  print('Age: $age');
+  print('Name: $name');
+  print('Is student: $isStudent');
+}
+</code></pre>
+<h2 is-upgraded>Compound Assignment Operators</h2>
+<p>Compound assignment operators combine an operation with assignment:</p>
+<table>
+<tr><td colspan="1" rowspan="1"><p><strong>Operator</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Description</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Equivalent To</strong></p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>+=</p>
+</td><td colspan="1" rowspan="1"><p>Add and assign</p>
+</td><td colspan="1" rowspan="1"><p>a += b is same as a = a + b</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>-=</p>
+</td><td colspan="1" rowspan="1"><p>Subtract and assign</p>
+</td><td colspan="1" rowspan="1"><p>a -= b is same as a = a - b</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>*=</p>
+</td><td colspan="1" rowspan="1"><p>Multiply and assign</p>
+</td><td colspan="1" rowspan="1"><p>a *= b is same as a = a * b</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>/=</p>
+</td><td colspan="1" rowspan="1"><p>Divide and assign</p>
+</td><td colspan="1" rowspan="1"><p>a /= b is same as a = a / b</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>~/=</p>
+</td><td colspan="1" rowspan="1"><p>Integer divide and assign</p>
+</td><td colspan="1" rowspan="1"><p>a ~/= b is same as a = a ~/ b</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>%=</p>
+</td><td colspan="1" rowspan="1"><p>Modulus and assign</p>
+</td><td colspan="1" rowspan="1"><p>a %= b is same as a = a % b</p>
+</td></tr>
+</table>
+<h2 is-upgraded>Practical Examples</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  double balance = 1000.0;
+  
+  print('=== Bank Account Example ===');
+  print('Initial balance: \$${balance.toStringAsFixed(2)}');
+  
+  // Deposits
+  balance += 500; // balance = balance + 500
+  print('After deposit: \$${balance.toStringAsFixed(2)}');
+  
+  // Withdrawals
+  balance -= 200; // balance = balance - 200
+  print('After withdrawal: \$${balance.toStringAsFixed(2)}');
+  
+  // Interest calculation
+  balance *= 1.05; // 5% interest
+  print('After interest: \$${balance.toStringAsFixed(2)}');
+  
+  // Shopping cart example
+  int itemCount = 0;
+  double totalPrice = 0.0;
+  
+  print('\n=== Shopping Cart ===');
+  
+  // Add items
+  itemCount += 1;
+  totalPrice += 29.99;
+  print('Added item 1: Count = $itemCount, Total = \$${totalPrice.toStringAsFixed(2)}');
+  
+  itemCount += 2;
+  totalPrice += 15.50 * 2;
+  print('Added 2 more items: Count = $itemCount, Total = \$${totalPrice.toStringAsFixed(2)}');
+  
+  // Apply discount
+  totalPrice *= 0.9; // 10% discount
+  print('After discount: \$${totalPrice.toStringAsFixed(2)}');
+}
+</code></pre>
+<h2 is-upgraded>Benefits of Compound Assignment</h2>
+<ul>
+<li><strong>Convenience</strong>: Shorter, more readable code</li>
+<li><strong>Efficiency</strong>: Often more efficient than separate operations</li>
+<li><strong>Clarity</strong>: Makes the intent clear</li>
+</ul>
+<p>Negative : Be careful with compound assignment - it modifies the original variable!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Relational Operators" duration="6">
+        <p>Relational operators are used to compare values and return boolean results. They're essential for making decisions in your code.</p>
+<h2 is-upgraded>Comparison Operators</h2>
+<table>
+<tr><td colspan="1" rowspan="1"><p><strong>Operator</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Name</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Description</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Example</strong></p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>></p>
+</td><td colspan="1" rowspan="1"><p>Greater than</p>
+</td><td colspan="1" rowspan="1"><p>Returns true if left operand is greater</p>
+</td><td colspan="1" rowspan="1"><p>10 > 5 = true</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p><</p>
+</td><td colspan="1" rowspan="1"><p>Less than</p>
+</td><td colspan="1" rowspan="1"><p>Returns true if left operand is smaller</p>
+</td><td colspan="1" rowspan="1"><p>3 < 7 = true</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>>=</p>
+</td><td colspan="1" rowspan="1"><p>Greater than or equal</p>
+</td><td colspan="1" rowspan="1"><p>Returns true if left operand is greater or equal</p>
+</td><td colspan="1" rowspan="1"><p>10 >= 10 = true</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p><=</p>
+</td><td colspan="1" rowspan="1"><p>Less than or equal</p>
+</td><td colspan="1" rowspan="1"><p>Returns true if left operand is smaller or equal</p>
+</td><td colspan="1" rowspan="1"><p>5 <= 5 = true</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>==</p>
+</td><td colspan="1" rowspan="1"><p>Equal to</p>
+</td><td colspan="1" rowspan="1"><p>Returns true if operands are equal</p>
+</td><td colspan="1" rowspan="1"><p>5 == 5 = true</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>!=</p>
+</td><td colspan="1" rowspan="1"><p>Not equal to</p>
+</td><td colspan="1" rowspan="1"><p>Returns true if operands are not equal</p>
+</td><td colspan="1" rowspan="1"><p>5 != 3 = true</p>
+</td></tr>
+</table>
+<h2 is-upgraded>Practical Examples</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  int age = 18;
+  double temperature = 25.5;
+  String grade = "A";
+  
+  print('=== Age Verification ===');
+  bool canVote = age >= 18;
+  bool isMinor = age < 18;
+  print('Can vote: $canVote');
+  print('Is minor: $isMinor');
+  
+  print('\n=== Temperature Check ===');
+  bool isHot = temperature > 30;
+  bool isCold = temperature < 10;
+  bool isComfortable = temperature >= 20 && temperature <= 25;
+  print('Is hot: $isHot');
+  print('Is cold: $isCold');
+  print('Is comfortable: $isComfortable');
+  
+  print('\n=== Grade Comparison ===');
+  bool isExcellent = grade == "A";
+  bool isNotFailing = grade != "F";
+  print('Is excellent: $isExcellent');
+  print('Is not failing: $isNotFailing');
+}
+</code></pre>
+<h2 is-upgraded>String Comparisons</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  String name1 = "Alice";
+  String name2 = "Bob";
+  String name3 = "Alice";
+  
+  print('=== String Comparisons ===');
+  print('name1 == name2: ${name1 == name2}'); // false
+  print('name1 == name3: ${name1 == name3}'); // true
+  print('name1 != name2: ${name1 != name2}'); // true
+  
+  // Lexicographical comparison
+  print('name1 < name2: ${name1.compareTo(name2) < 0}'); // true (A comes before B)
+  print('name2 > name1: ${name2.compareTo(name1) > 0}'); // true
+}
+</code></pre>
+<h2 is-upgraded>Real-world Application</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  // E-commerce price comparison
+  double productPrice = 49.99;
+  double userBudget = 50.0;
+  double shippingCost = 5.99;
+  
+  print('=== Shopping Decision ===');
+  print('Product price: \$${productPrice.toStringAsFixed(2)}');
+  print('Your budget: \$${userBudget.toStringAsFixed(2)}');
+  print('Shipping cost: \$${shippingCost.toStringAsFixed(2)}');
+  
+  double totalCost = productPrice + shippingCost;
+  bool canAfford = totalCost <= userBudget;
+  bool needsShipping = shippingCost > 0;
+  
+  print('Total cost: \$${totalCost.toStringAsFixed(2)}');
+  print('Can afford: $canAfford');
+  print('Needs shipping: $needsShipping');
+  
+  if (canAfford) {
+    print('✅ You can buy this product!');
+  } else {
+    print('❌ Product exceeds your budget');
+  }
+}
+</code></pre>
+<p>Positive : Relational operators are fundamental for conditional logic and decision-making in programs!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Logical Operators" duration="7">
+        <p>Logical operators are used to combine multiple conditions and create complex boolean expressions. They're essential for decision-making in programming.</p>
+<h2 is-upgraded>Logical Operators Table</h2>
+<table>
+<tr><td colspan="1" rowspan="1"><p><strong>Operator</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Name</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Description</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Example</strong></p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>&&</p>
+</td><td colspan="1" rowspan="1"><p>Logical AND</p>
+</td><td colspan="1" rowspan="1"><p>Returns true if both operands are true</p>
+</td><td colspan="1" rowspan="1"><p>true && true = true</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>||</p>
+</td><td colspan="1" rowspan="1"><p>Logical OR</p>
+</td><td colspan="1" rowspan="1"><p>Returns true if at least one operand is true</p>
+</td><td colspan="1" rowspan="1"><p>true || false = true</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>!</p>
+</td><td colspan="1" rowspan="1"><p>Logical NOT</p>
+</td><td colspan="1" rowspan="1"><p>Inverts the boolean value</p>
+</td><td colspan="1" rowspan="1"><p>!true = false</p>
+</td></tr>
+</table>
+<h2 is-upgraded>Truth Tables</h2>
+<p>Understanding how logical operators work:</p>
+<pre><code language="language-dart" class="language-dart">void main() {
+  print('=== AND Truth Table ===');
+  print('true && true = ${true && true}');   // true
+  print('true && false = ${true && false}'); // false
+  print('false && true = ${false && true}'); // false
+  print('false && false = ${false && false}'); // false
+  
+  print('\n=== OR Truth Table ===');
+  print('true || true = ${true || true}');   // true
+  print('true || false = ${true || false}'); // true
+  print('false || true = ${false || true}'); // true
+  print('false || false = ${false || false}'); // false
+  
+  print('\n=== NOT Truth Table ===');
+  print('!true = ${!true}');   // false
+  print('!false = ${!false}'); // true
+}
+</code></pre>
+<h2 is-upgraded>Practical Examples</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  int age = 25;
+  bool hasLicense = true;
+  bool hasInsurance = false;
+  bool isStudent = true;
+  
+  print('=== Driving Eligibility ===');
+  
+  // Can drive if age >= 16 AND has license
+  bool canDrive = age >= 16 && hasLicense;
+  print('Can drive: $canDrive');
+  
+  // Can rent car if age >= 21 AND has license AND has insurance
+  bool canRentCar = age >= 21 && hasLicense && hasInsurance;
+  print('Can rent car: $canRentCar');
+  
+  // Can get student discount if is student OR age < 18
+  bool canGetStudentDiscount = isStudent || age < 18;
+  print('Can get student discount: $canGetStudentDiscount');
+  
+  // Cannot drive if NOT (age >= 16 AND has license)
+  bool cannotDrive = !(age >= 16 && hasLicense);
+  print('Cannot drive: $cannotDrive');
+}
+</code></pre>
+<h2 is-upgraded>Complex Conditions</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  double temperature = 22.5;
+  bool isRaining = false;
+  bool isWeekend = true;
+  int time = 14; // 2 PM
+  
+  print('=== Weather Activity Decision ===');
+  
+  // Good for outdoor activities
+  bool goodWeather = temperature >= 20 && temperature <= 30 && !isRaining;
+  print('Good weather: $goodWeather');
+  
+  // Can go hiking if good weather AND (weekend OR early morning)
+  bool canGoHiking = goodWeather && (isWeekend || time < 10);
+  print('Can go hiking: $canGoHiking');
+  
+  // Should stay inside if bad weather OR late night
+  bool shouldStayInside = !goodWeather || time > 22 || time < 6;
+  print('Should stay inside: $shouldStayInside');
+  
+  // Perfect conditions: good weather AND weekend AND afternoon
+  bool perfectConditions = goodWeather && isWeekend && time >= 12 && time <= 18;
+  print('Perfect conditions: $perfectConditions');
+}
+</code></pre>
+<h2 is-upgraded>Operator Precedence</h2>
+<p>Understanding operator precedence is crucial:</p>
+<pre><code language="language-dart" class="language-dart">void main() {
+  bool a = true;
+  bool b = false;
+  bool c = true;
+  
+  print('=== Operator Precedence ===');
+  
+  // Without parentheses (rely on precedence)
+  bool result1 = a && b || c;
+  print('a && b || c = $result1'); // true (c is true)
+  
+  // With explicit parentheses
+  bool result2 = (a && b) || c;
+  print('(a && b) || c = $result2'); // true (c is true)
+  
+  // Complex logical expression
+  bool result3 = !(a && b) && c;
+  print('!(a && b) && c = $result3'); // true
+}
+</code></pre>
+<p>Positive : Understanding operator precedence helps you write clearer and more predictable code!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Type Test Operators" duration="4">
+        <p>Type test operators are used to check the type of an object at runtime. They're useful for ensuring type safety and handling different data types.</p>
+<h2 is-upgraded>Type Test Operators</h2>
+<table>
+<tr><td colspan="1" rowspan="1"><p><strong>Operator</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Name</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Description</strong></p>
+</td><td colspan="1" rowspan="1"><p><strong>Example</strong></p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>is</p>
+</td><td colspan="1" rowspan="1"><p>Is</p>
+</td><td colspan="1" rowspan="1"><p>Returns true if object is of specified type</p>
+</td><td colspan="1" rowspan="1"><p>value is String</p>
+</td></tr>
+<tr><td colspan="1" rowspan="1"><p>is!</p>
+</td><td colspan="1" rowspan="1"><p>Is not</p>
+</td><td colspan="1" rowspan="1"><p>Returns true if object is NOT of specified type</p>
+</td><td colspan="1" rowspan="1"><p>value is! int</p>
+</td></tr>
+</table>
+<h2 is-upgraded>Practical Examples</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  // Testing different types
+  String text = "Dart Tutorial";
+  int number = 42;
+  double decimal = 3.14;
+  bool flag = true;
+  
+  print('=== Type Testing ===');
+  
+  // Using 'is' operator
+  print('text is String: ${text is String}');     // true
+  print('number is int: ${number is int}');       // true
+  print('decimal is double: ${decimal is double}'); // true
+  print('flag is bool: ${flag is bool}');         // true
+  
+  // Using 'is!' operator
+  print('text is! int: ${text is! int}');         // true
+  print('number is! String: ${number is! String}'); // true
+  
+  // Testing with dynamic type
+  dynamic value = "Hello";
+  print('value is String: ${value is String}');   // true
+  
+  value = 123;
+  print('value is int: ${value is int}');         // true
+  
+  // Practical example with mixed list
+  List<dynamic> mixedList = ["Hello", 42, 3.14, true];
+  
+  print('\n=== Processing Mixed List ===');
+  for (var item in mixedList) {
+    if (item is String) {
+      print('$item is a String');
+    } else if (item is int) {
+      print('$item is an int');
+    } else if (item is double) {
+      print('$item is a double');
+    } else if (item is bool) {
+      print('$item is a bool');
+    }
+  }
+}
+</code></pre>
+<h2 is-upgraded>Real-world Application</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  // API response handling
+  Map<String, dynamic> apiResponse = {
+    'name': 'John Doe',
+    'age': 30,
+    'isActive': true,
+    'score': 95.5,
+    'tags': ['developer', 'flutter']
+  };
+  
+  print('=== API Response Processing ===');
+  
+  for (var entry in apiResponse.entries) {
+    var key = entry.key;
+    var value = entry.value;
+    
+    if (value is String) {
+      print('$key: String value = "$value"');
+    } else if (value is int) {
+      print('$key: Integer value = $value');
+    } else if (value is double) {
+      print('$key: Double value = $value');
+    } else if (value is bool) {
+      print('$key: Boolean value = $value');
+    } else if (value is List) {
+      print('$key: List value = $value');
+    }
+  }
+}
+</code></pre>
+<p>Negative : Type test operators are essential for handling dynamic data and ensuring type safety!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Practical Examples and Exercises" duration="10">
+        <p>Now let's put everything together with some practical examples and exercises to reinforce your understanding of operators.</p>
+<h2 is-upgraded>Example 1: Calculator Program</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  double num1 = 10.5;
+  double num2 = 3.2;
+  
+  print('=== Simple Calculator ===');
+  print('Numbers: $num1 and $num2');
+  
+  // Arithmetic operations
+  print('Addition: ${num1 + num2}');
+  print('Subtraction: ${num1 - num2}');
+  print('Multiplication: ${num1 * num2}');
+  print('Division: ${num1 / num2}');
+  print('Integer Division: ${num1 ~/ num2}');
+  print('Modulus: ${num1 % num2}');
+  
+  // Comparison
+  print('\n=== Comparisons ===');
+  print('$num1 > $num2: ${num1 > num2}');
+  print('$num1 == $num2: ${num1 == num2}');
+  print('$num1 != $num2: ${num1 != num2}');
+}
+</code></pre>
+<h2 is-upgraded>Example 2: User Authentication System</h2>
+<pre><code language="language-dart" class="language-dart">void main() {
+  String username = "admin";
+  String password = "secret123";
+  int loginAttempts = 0;
+  bool isLocked = false;
+  
+  print('=== Login System ===');
+  
+  // First attempt
+  bool validCredentials = (username == "admin") && (password == "secret123");
+  print('Valid credentials: $validCredentials');
+  
+  if (validCredentials) {
+    print('Login successful!');
+    loginAttempts = 0;
+  } else {
+    loginAttempts++;
+    print('Login failed. Attempts: $loginAttempts');
+  }
+  
+  // Check if account should be locked
+  isLocked = loginAttempts >= 3;
+  print('Account locked: $isLocked');
+  
+  // Age verification example
+  int userAge = 17;
+  bool hasParentalConsent = true;
+  bool canAccessContent = (userAge >= 18) || (userAge >= 13 && hasParentalConsent);
+  
+  print('Can access content: $canAccessContent');
+}
+</code></pre>
+<h2 is-upgraded>Exercise: Grade Calculator</h2>
+<p>Create a program that calculates a student's grade based on their scores:</p>
+<pre><code language="language-dart" class="language-dart">void main() {
+  // Your code here
+  double assignment1 = 85;
+  double assignment2 = 92;
+  double midterm = 78;
+  double finalExam = 88;
+  
+  // Calculate weighted average
+  double finalGrade = (assignment1 * 0.2) + 
+                      (assignment2 * 0.2) + 
+                      (midterm * 0.3) + 
+                      (finalExam * 0.3);
+  
+  // Determine letter grade
+  String letterGrade;
+  if (finalGrade >= 90) {
+    letterGrade = "A";
+  } else if (finalGrade >= 80) {
+    letterGrade = "B";
+  } else if (finalGrade >= 70) {
+    letterGrade = "C";
+  } else if (finalGrade >= 60) {
+    letterGrade = "D";
+  } else {
+    letterGrade = "F";
+  }
+  
+  print('Final Grade: ${finalGrade.toStringAsFixed(2)}');
+  print('Letter Grade: $letterGrade');
+  print('Passed: ${finalGrade >= 60}');
+}
+</code></pre>
+<h2 is-upgraded>Challenge Exercise: Number Guessing Game</h2>
+<p>Create a simple number guessing game using operators:</p>
+<pre><code language="language-dart" class="language-dart">import 'dart:math';
+
+void main() {
+  Random random = Random();
+  int secretNumber = random.nextInt(100) + 1;
+  int attempts = 0;
+  int maxAttempts = 7;
+  
+  print('=== Number Guessing Game ===');
+  print('I\'m thinking of a number between 1 and 100.');
+  print('You have $maxAttempts attempts to guess it!');
+  
+  while (attempts < maxAttempts) {
+    attempts++;
+    print('\nAttempt $attempts/$maxAttempts');
+    
+    // Simulate user input (in real app, you'd use stdin.readLineSync())
+    int userGuess = 50; // This would be user input
+    
+    print('Your guess: $userGuess');
+    
+    if (userGuess == secretNumber) {
+      print('🎉 Congratulations! You guessed it in $attempts attempts!');
+      break;
+    } else if (userGuess < secretNumber) {
+      print('Too low! Try a higher number.');
+    } else {
+      print('Too high! Try a lower number.');
+    }
+    
+    if (attempts == maxAttempts) {
+      print('😔 Game Over! The number was $secretNumber');
+    }
+  }
+}
+</code></pre>
+<p>Positive : These practical examples show how operators are used in real-world scenarios!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Summary" duration="5">
+        <p>Congratulations! You've successfully learned about operators in Dart. Let's recap what we covered:</p>
+<h2 is-upgraded>What You Learned</h2>
+<p>✅ <strong>Arithmetic Operators</strong>: Addition (+), subtraction (-), multiplication (*), division (/), integer division (~/), and modulus (%)</p>
+<p>✅ <strong>Increment/Decrement Operators</strong>: Pre/post increment (++var, var++) and pre/post decrement (--var, var--)</p>
+<p>✅ <strong>Assignment Operators</strong>: Simple assignment (=) and compound assignments (+=, -=, *=, /=, etc.)</p>
+<p>✅ <strong>Relational Operators</strong>: Comparison operators (>, <, >=, <=, ==, !=) for boolean results</p>
+<p>✅ <strong>Logical Operators</strong>: AND (&&), OR (||), and NOT (!) for combining conditions</p>
+<p>✅ <strong>Type Test Operators</strong>: `is` and `is!` for runtime type checking</p>
+<h2 is-upgraded>Key Takeaways</h2>
+<ol type="1">
+<li><strong>Operator Precedence</strong>: Understand which operators are evaluated first</li>
+<li><strong>Type Safety</strong>: Dart's type system ensures safe operations</li>
+<li><strong>Boolean Logic</strong>: Master logical operators for complex conditions</li>
+<li><strong>Practical Applications</strong>: Use operators in real-world scenarios</li>
+</ol>
+<h2 is-upgraded>Next Steps</h2>
+<ul>
+<li>Practice with more complex expressions</li>
+<li>Explore Dart's null safety features</li>
+<li>Learn about collections and their operators</li>
+<li>Build projects that combine multiple operator types</li>
+</ul>
+<h2 is-upgraded>Additional Resources</h2>
+<ul>
+<li><a href="https://dart.dev/guides/language/language-tour" target="_blank">Dart Language Tour</a></li>
+<li><a href="https://dart.dev/guides" target="_blank">Dart Documentation</a></li>
+<li><a href="https://dartpad.dev/" target="_blank">Dart Pad</a> - Online Dart editor</li>
+</ul>
+<p>Positive : You now have a solid foundation in Dart operators and can use them effectively in your programs!</p>
+<p><strong>Happy Coding! 🚀</strong></p>
+
+
+      </google-codelab-step>
+    
+  </google-codelab>
+
+  <script src="https://storage.googleapis.com/claat-public/native-shim.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/custom-elements.min.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/prettify.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/codelab-elements.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/demo.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/script.js"></script>
+
+</body>
+</html>

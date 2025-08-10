@@ -1,0 +1,29 @@
+{
+  "environment": "web",
+  "format": "html",
+  "prefix": "https://storage.googleapis.com",
+  "mainga": "UA-49880327-14",
+  "updated": "2025-01-27T12:00:00+00:00",
+  "id": "dart-operators-codelabs",
+  "duration": 45,
+  "title": "Dart Operators: A Comprehensive Guide",
+  "summary": "Learn all about operators in Dart programming language - arithmetic, logical, relational, and more",
+  "source": "dart-operators-lesson.md",
+  "theme": "",
+  "status": [
+    "published"
+  ],
+  "category": [
+    "codelab",
+    "dart",
+    "programming",
+    "operators"
+  ],
+  "tags": [
+    "dart",
+    "programming",
+    "operators"
+  ],
+  "feedback": "https://github.com/your-repo",
+  "url": "dart-operators-codelabs"
+} 
